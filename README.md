@@ -16,7 +16,7 @@ I am a student from **Córdoba, Argentina**, currently exploring the intersectio
 - 🌱 **Learning Path | Aprendizaje:** Deepening my knowledge in Airflow and Cloud Architectures. / *Profundizando en orquestación con Airflow y arquitecturas en la nube.*
 - ☕ **Ask me about | Pregúntame sobre:** Python, Docker, GCP, Debian Linux, or café spots in Córdoba. / *Python, Docker, GCP, Debian Linux o lugares de café en Córdoba.*
 - 📫 **Reach me at | Contacto:** [tu.email@email.com](mailto:tu.email@email.com)
-- 📄 **Resume | Mi CV:** [English Version](LINK_EN) | [Versión Español](LINK_ES)
+- 📄 **Resume | Mi CV:** [English Version](LINK_EN) | [Versión Español](https://drive.google.com/file/d/1CPjaupfmp0sZf4L7hG0Md0R4JQcLbEGu/view?usp=sharing)
 
 ---
 
