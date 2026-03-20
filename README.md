@@ -15,8 +15,8 @@ I am a student from **Córdoba, Argentina**, currently exploring the intersectio
 - 🔭 **Current Project | Proyecto Actual:** Building an end-to-end pipeline (API + Docker + GCP). / *Construyendo un pipeline integral (API + Docker + GCP).*
 - 🌱 **Learning Path | Aprendizaje:** Deepening my knowledge in Airflow and Cloud Architectures. / *Profundizando en orquestación con Airflow y arquitecturas en la nube.*
 - ☕ **Ask me about | Pregúntame sobre:** Python, Docker, GCP, Debian Linux, or café spots in Córdoba. / *Python, Docker, GCP, Debian Linux o lugares de café en Córdoba.*
-- 📫 **Reach me at | Contacto:** [nahueltrejo7@gmail.com](mailto:nahueltrejo7@gmail.com)
-- 📄 **Resume | Mi CV:** [English Version](LINK_EN) | [Versión Español](https://drive.google.com/file/d/1CPjaupfmp0sZf4L7hG0Md0R4JQcLbEGu/view?usp=sharing)
+- 📫 **Reach me at | Contacto:**[ nahueltrejo7@gmail.com ](mailto:nahueltrejo7@gmail.com)
+- 📄 **Resume | Mi CV:** [Versión Español](https://drive.google.com/file/d/1CPjaupfmp0sZf4L7hG0Md0R4JQcLbEGu/view?usp=sharing)
 
 ---
 
